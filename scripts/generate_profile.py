@@ -100,7 +100,7 @@ def load_data() -> dict:
     d = {"repos": None, "stars": None, "followers": None, "languages": [], "calendar": None,
          "total": None, "active": None, "avatar": None}
     if PREVIEW:
-        d.update(repos=14, stars=9, followers=37, languages=["Python", "Jupyter Notebook", "TypeScript"])
+        d.update(repos=14, stars=9, followers=37, languages=["Python", "Java", "TypeScript", "JavaScript"])
         d["calendar"] = sample_calendar()
     else:
         avatar_url = None
